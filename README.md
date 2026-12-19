@@ -33,7 +33,7 @@ This is an interactive Tic-Tac-Toe game implemented using vanilla JavaScript, HT
 No installation required! Simply clone or download this repository and open the HTML file in your web browser.
 
 ```bash
-git clone https://github.com/coderMayank69/TIC-TAC-TOE.git
+git clone https://github.com/mayankcodes-dev/TIC-TAC-TOE.git
 cd TIC-TAC-TOE
 # Open index.html in your browser
 ```
@@ -50,7 +50,7 @@ cd TIC-TAC-TOE
 
 ## Author
 
-[coderMayank69](https://github.com/coderMayank69)
+[mayankcodes-dev](https://github.com/mayankcodes-dev)
 
 ## License
 
